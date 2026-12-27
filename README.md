@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2769-find-the-maximum-achievable-number](https://github.com/mohammedmunvar05-beep/leetcodechallenge/tree/master/2769-find-the-maximum-achievable-number) |
 | [3099-harshad-number](https://github.com/mohammedmunvar05-beep/leetcodechallenge/tree/master/3099-harshad-number) |
 | [3783-mirror-distance-of-an-integer](https://github.com/mohammedmunvar05-beep/leetcodechallenge/tree/master/3783-mirror-distance-of-an-integer) |
+| [3894-traffic-signal-color](https://github.com/mohammedmunvar05-beep/leetcodechallenge/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mohammedmunvar05-beep/leetcodechallenge/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/mohammedmunvar05-beep/leetcodechallenge/tree/master/2390-removing-stars-from-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/mohammedmunvar05-beep/leetcodechallenge/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/mohammedmunvar05-beep/leetcodechallenge/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mohammedmunvar05-beep/leetcodechallenge/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/mohammedmunvar05-beep/leetcodechallenge/tree/master/2390-removing-stars-from-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/mohammedmunvar05-beep/leetcodechallenge/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/mohammedmunvar05-beep/leetcodechallenge/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
